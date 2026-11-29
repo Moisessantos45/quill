@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Quill
+Comment=Editor y visor nativo de Markdown con Mermaid
+Exec=quill %F
+Icon=quill
+Terminal=false
+Type=Application
+Categories=Office;TextEditor;Utility;
+MimeType=text/markdown;text/x-markdown;
+StartupWMClass=quill
+StartupNotify=true
+Keywords=markdown;editor;viewer;mermaid;notes;

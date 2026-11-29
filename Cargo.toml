@@ -1,0 +1,28 @@
+[package]
+name = "quill"
+version = "0.1.0"
+edition = "2024"
+description = "Editor y visor nativo de Markdown con diagramas Mermaid"
+authors = ["Moises Santos"]
+license = "MIT"
+repository = "https://github.com/Moisessantos45/quill"
+homepage = "https://github.com/Moisessantos45/quill"
+
+[dependencies]
+eframe = "0.37.0"
+egui = "0.37"
+egui_commonmark = { version = "0.26.0", features = ["better_syntax_highlighting"] }
+mermaid-rs-renderer = "0.3.1"
+resvg = "0.50.0"
+rfd = "0.18.0"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
